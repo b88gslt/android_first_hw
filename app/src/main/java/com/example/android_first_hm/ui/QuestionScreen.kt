@@ -3,6 +3,7 @@ package com.example.android_first_hm.ui
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.layout.navigationBarsPadding
+import androidx.compose.foundation.layout.imePadding
 import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.*
@@ -28,6 +29,7 @@ fun QuestionScreen(
         modifier = modifier
             .fillMaxSize()
             .padding(24.dp)
+            .imePadding()
     ) {
         Card(
             modifier = Modifier
